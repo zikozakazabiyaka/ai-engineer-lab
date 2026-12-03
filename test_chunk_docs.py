@@ -18,3 +18,9 @@ def test_largest_files(tmp_path):
     make_docs(tmp_path)
     _, _, largest_files = chunk_docs(tmp_path)
     assert largest_files == [("b.md", 2), ("a.md", 1)]
+
+def test_empty_folder(tmp_path):
+    total_chunks, avg_length, largest_files = chunk_docs(tmp_path)
+    assert total_chunks == 0
+    assert avg_length == 0
+    assert largest_files == []
