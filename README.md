@@ -1,5 +1,7 @@
 # ai-engineer-lab
 
+[![tests](https://github.com/zikozakazabiyaka/ai-engineer-lab/actions/workflows/tests.yml/badge.svg)](https://github.com/zikozakazabiyaka/ai-engineer-lab/actions/workflows/tests.yml)
+
 Learning log: small Python exercises on the way to an AI engineer portfolio. The running thread is the building blocks of a RAG service: reading documents, splitting them into chunks, and testing each step.
 
 ## What's here
