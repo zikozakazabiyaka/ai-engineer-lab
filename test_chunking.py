@@ -23,6 +23,6 @@ def test_overlap_lower_zero():
     with pytest.raises(ValueError):
         split_text("abcdefghij", 4, -2)
 
-def test_overlap_to_big():
+def test_overlap_too_big():
     with pytest.raises(ValueError):
         split_text("abcdefghij", 4, 22)
